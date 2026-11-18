@@ -96,7 +96,7 @@ Demo: Tab → Cmd+K → Cmd+I with a multi-file question.
 | 21 | Eric factory talk (thumbnail) | 201 | Links to YouTube |
 | 22 | The third era | 201 | Discussion |
 | 23 | Try it | / | CTAs |
-| 24 | End | / | Docs · Community · Changelog · sanjeed.in |
+| 24 | End | / | Docs · Community · Changelog · sanjeedm.com |
 
 **Trimmed vs old deck:** factory arc (5 slides) collapsed to one "third era" slide. Restore from git if a factory-heavy talk is needed.
 
@@ -149,7 +149,7 @@ slidev-theme-cursor/   ← linked theme
 | `ComposerStats.vue` | Composer 2.5 slide |
 | `SocialGrid.vue` | Tweet grid (defaults in `social-slide.ts`) |
 | `VisualBullets.vue` | 201 feature bullets + product-shot |
-| `EndSlide.vue` | Closing: Docs, Community, Changelog; footer sanjeed.in |
+| `EndSlide.vue` | Closing: Docs, Community, Changelog; footer sanjeedm.com |
 
 ## Images (201 only, optional)
 
@@ -181,7 +181,7 @@ cd demo && npm install && npm run demo   # needs CURSOR_API_KEY
 
 Update **Try it** slide before each talk. Links go stale quickly.
 
-**Try it** (penultimate slide) holds download / product CTAs. **End** (`EndSlide.vue`) holds Docs → Community → Changelog; footer **sanjeed.in**. Do not swap these roles.
+**Try it** (penultimate slide) holds download / product CTAs. **End** (`EndSlide.vue`) holds Docs → Community → Changelog; footer **sanjeedm.com**. Do not swap these roles.
 
 ---
 
@@ -258,7 +258,7 @@ Orange dot = brand accent `#f54e00` via CSS only. One marker per line.
 Fixed unless Sanjeed asks:
 
 1. Docs → Community → Changelog (that order)
-2. Footer link: **sanjeed.in** → https://sanjeed.in
+2. Footer link: **sanjeedm.com** → https://sanjeedm.com
 
 ### Verify before ship
 

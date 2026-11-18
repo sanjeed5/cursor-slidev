@@ -33,7 +33,7 @@ const links = [
       </nav>
 
       <p class="end-slide__footer">
-        <a href="https://sanjeed.in" target="_blank" class="link-plain">sanjeed.in</a>
+        <a href="https://sanjeedm.com" target="_blank" class="link-plain">sanjeedm.com</a>
       </p>
     </div>
   </div>

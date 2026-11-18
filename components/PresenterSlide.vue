@@ -28,7 +28,7 @@ const social = [
           <span class="presenter-arc-sep">→</span>
           <span>AI Consultant</span>
         </p>
-        <a href="https://sanjeed.in" target="_blank" class="presenter-site link-plain">sanjeed.in</a>
+        <a href="https://sanjeedm.com" target="_blank" class="presenter-site link-plain">sanjeedm.com</a>
       </div>
 
       <div class="presenter-social">
